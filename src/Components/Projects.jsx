@@ -18,22 +18,23 @@ import melamine from "/Images/Melamine.png";
 import fourdream from "/Images/4Dream.png";
 import yalamatch from "/Images/yala-match.png";
 import syntaxAcademy from "/Images/syntax-academy.jpeg";
+import rawaquh from "/Images/rawaquh.png";
 
-import responsiveImage from "/Images/BABa.png";
+import responsiveImage from "/Images/baba app .png";
 
 const Projects = () => {
   const projects = [
     {
-      id: 10,
-      name: "Syntax Academy",
-      tag: "EdTech",
+      id: 11,
+      name: "Rawaquh",
+      tag: "Service",
       description:
-        "Educational platform for programming courses with progress tracking, offline access, and a full desktop dashboard for students to manage courses and learning.",
-      image: syntaxAcademy,
-      googlePlay: "https://play.google.com/store/apps/details?id=com.syntax.academy&hl=en",
+        "Saudi app for booking beauty services, photography, wedding halls, barbershops, massage, and spa. A seamless platform connecting users with top-rated service providers.",
+      image: rawaquh,
+      googlePlay: "https://play.google.com/store/apps/details?id=rawaquh.shop&hl=en",
+      appStore: "https://apps.apple.com/eg/app/rawaquh-%D8%B1%D9%88%D8%A7%D9%82%D8%A9/id6798596626",
     },
-
-      {
+    {
       id: 3,
       name: "BaBa App",
       tag: "In Progress",
@@ -46,21 +47,31 @@ const Projects = () => {
     },
 
 
-   {
+    {
       id: 1,
       name: "Islamic Brand",
       tag: "E-commerce",
-      description:"Islamic Brand is a modern mobile application designed to provide a seamless shopping experience for modest fashion. The app allows users to explore a wide range of high-quality Islamic clothing with elegant and contemporary designs suitable for everyday wear and special occasions.",
+      description: "Islamic Brand is a modern mobile application designed to provide a seamless shopping experience for modest fashion. The app allows users to explore a wide range of high-quality Islamic clothing with elegant and contemporary designs suitable for everyday wear and special occasions.",
       image: islamic,
       googlePlay: "https://play.google.com/store/apps/details?id=com.islamic.brand",
       huaweiAppStore: "https://appgallery.huawei.com/app/C117105149",
       // appStore: "#",
     },
+
+    {
+      id: 10,
+      name: "Syntax Academy",
+      tag: "EdTech",
+      description:
+        "Educational platform for programming courses with progress tracking, offline access, and a full desktop dashboard for students to manage courses and learning.",
+      image: syntaxAcademy,
+      googlePlay: "https://play.google.com/store/apps/details?id=com.syntax.academy&hl=en",
+    },
     {
       id: 5,
       name: "OnNextStay",
       tag: "Service",
-      description:"Developed On Next Stay, a cleaning service app with separate roles for admin,clients, and cleaners, enabling easy booking and management of home/villa cleaning services.",
+      description: "Developed On Next Stay, a cleaning service app with separate roles for admin,clients, and cleaners, enabling easy booking and management of home/villa cleaning services.",
       image: todoImage,
       // googlePlay: "#",
     },
@@ -74,7 +85,7 @@ const Projects = () => {
       image: bayoumi,
       googlePlay: "https://play.google.com/store/apps/details?id=com.bayoumy",
       appStore: "https://apps.apple.com/eg/app/bayoumi-gallery-%D8%AC%D8%A7%D9%84%D9%8A%D8%B1%D9%8A-%D8%A8%D9%8A%D9%88%D9%85%D9%8A/id6471124378",
-      downloads: "1K+",  
+      downloads: "1K+",
 
     },
 
@@ -82,30 +93,30 @@ const Projects = () => {
       id: 1,
       name: "Eval Eltorky",
       tag: "E-commerce",
-      description:"Eval El Torkey is a household products brand specializing in high-quality melamine and homeware items. I rebuilt their mobile application from scratch, replacing an older legacy version with a modern, scalable Flutter app",
+      description: "Eval El Torkey is a household products brand specializing in high-quality melamine and homeware items. I rebuilt their mobile application from scratch, replacing an older legacy version with a modern, scalable Flutter app",
       image: evalImage,
       googlePlay: "https://play.google.com/store/apps/details?id=com.evall",
       appStore: "https://apps.apple.com/eg/app/eval-eltorkey-%D8%A7%D9%8A%D9%81%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A/id6444809492",
-       downloads: "5K+",  
+      downloads: "5K+",
 
     },
 
 
-                {
+    {
       id: 1,
       name: "Yala Match",
       tag: "Sports",
-      description:"Yala Match is a football match booking app that allows users to easily find and book football fields in various cities. The app features separate dashboards for field owners and admins, enabling efficient management of bookings and monitoring of activities.",
+      description: "Yala Match is a football match booking app that allows users to easily find and book football fields in various cities. The app features separate dashboards for field owners and admins, enabling efficient management of bookings and monitoring of activities.",
       image: yalamatch,
       googlePlay: "https://play.google.com/store/apps/details?id=app.yalamatch",
       appStore: "https://apps.apple.com/eg/app/yalamatch/id6751447545",
       huaweiAppStore: "https://appgallery.huawei.com/app/C117202075",
-       downloads: "100+",  
+      downloads: "100+",
 
     },
 
 
-            {
+    {
       id: 1,
       name: "Coffe Town",
       tag: "E-commerce",
@@ -116,21 +127,21 @@ const Projects = () => {
       // appStore: "#",
     },
 
-            {
+    {
       id: 1,
       name: "4Dream",
       tag: "E-commerce",
-      description:"an Egyptian home-fragrance & household care brand—covering air fresheners, incense, floor & surface cleaners, shower gel, shampoo, and body splash",
+      description: "an Egyptian home-fragrance & household care brand—covering air fresheners, incense, floor & surface cleaners, shower gel, shampoo, and body splash",
       image: fourdream,
       googlePlay: "https://play.google.com/store/apps/details?id=com.FourDream",
       appStore: "https://apps.apple.com/eg/app/4dream/id6754845628",
     },
 
-            {
+    {
       id: 1,
       name: "Melamine Elsherif",
       tag: "E-commerce",
-      description:"Al Sherif Melamine is a mobile application designed to showcase the company’s products and brand history. The app allows users to explore a wide range of high-quality melamine kitchenware with modern designs, reflecting over 65 years of manufacturing experience.",
+      description: "Al Sherif Melamine is a mobile application designed to showcase the company’s products and brand history. The app allows users to explore a wide range of high-quality melamine kitchenware with modern designs, reflecting over 65 years of manufacturing experience.",
       image: melamine,
       googlePlay: "https://play.google.com/store/apps/details?id=com.melamine_elsherif",
       appStore: "https://apps.apple.com/eg/app/melamine-elsherif/id6746694839",
@@ -204,9 +215,8 @@ const Projects = () => {
                     <h3 className="text-white text-base font-bold">{project.name}</h3>
                     {project.tag && (
                       <span
-                        className={`text-xs font-semibold px-2.5 py-0.5 rounded-full border ${
-                          tagColors[project.tag] || "text-gray-400 bg-white/5 border-white/10"
-                        }`}
+                        className={`text-xs font-semibold px-2.5 py-0.5 rounded-full border ${tagColors[project.tag] || "text-gray-400 bg-white/5 border-white/10"
+                          }`}
                       >
                         {project.tag}
                       </span>

@@ -137,7 +137,7 @@ const Aboutme = () => {
       <Projects />
 
       {/* ── Experience ── */}
-      <section className="py-20 px-6 bg-[#07070f]">
+      {/* <section className="py-20 px-6 bg-[#07070f]">
         <div className="max-w-4xl mx-auto">
           <motion.div {...fadeUp} className="text-center mb-4">
             <SectionLabel><Briefcase className="h-3 w-3" /> Work</SectionLabel>
@@ -148,7 +148,7 @@ const Aboutme = () => {
             <div className="absolute left-5 top-0 bottom-0 w-px bg-gradient-to-b from-cyan-500/50 via-violet-500/50 to-transparent" />
             <div className="space-y-8 pl-14">
 
-              {/* Dokkan */}
+              Dokkan
               <div className="relative">
                 <div className="absolute -left-9 top-1 w-8 h-8 bg-gradient-to-br from-cyan-500 to-violet-600 rounded-full flex items-center justify-center shadow-lg shadow-violet-500/30">
                   <FaBriefcase className="text-white text-xs" />
@@ -180,7 +180,7 @@ const Aboutme = () => {
                   <p className="text-gray-400 text-sm mb-4">
                     Developed and deployed{" "}
                     <span className="text-white font-semibold">6+ production e-commerce apps</span>{" "}
-                    on Google Play &amp; App Store.
+                    on Google Play & App Store.
                   </p>
                   <div className="flex flex-wrap gap-2">
                     {["BayoumiStore", "EvalEltorky", "4Dream", "AlSherif Melamine", "SilverPure", "Premium Mart"].map(
@@ -197,7 +197,7 @@ const Aboutme = () => {
                 </Card>
               </div>
 
-              {/* Camp Coding */}
+              Camp Coding
               <div className="relative">
                 <div className="absolute -left-9 top-1 w-8 h-8 bg-gradient-to-br from-cyan-500 to-violet-600 rounded-full flex items-center justify-center shadow-lg shadow-violet-500/30">
                   <FaBriefcase className="text-white text-xs" />
@@ -236,7 +236,7 @@ const Aboutme = () => {
                 </Card>
               </div>
 
-              {/* CORE Academy */}
+              CORE Academy
               <div className="relative">
                 <div className="absolute -left-9 top-1 w-8 h-8 bg-gradient-to-br from-cyan-500 to-violet-600 rounded-full flex items-center justify-center shadow-lg shadow-violet-500/30">
                   <FaBriefcase className="text-white text-xs" />
@@ -263,7 +263,7 @@ const Aboutme = () => {
                       <span className="text-violet-400 mt-1">▸</span>
                       Trained{" "}
                       <span className="text-white font-semibold">15+ students</span>{" "}
-                      in Flutter development &amp; state management
+                      in Flutter development & state management
                     </li>
                     <li className="flex items-start gap-2">
                       <span className="text-violet-400 mt-1">▸</span>
@@ -282,15 +282,15 @@ const Aboutme = () => {
             </div>
           </motion.div>
         </div>
-      </section>
+      </section> */}
 
       {/* ── Training & Activities ── */}
-      <section className="py-20 px-6 bg-[#050508]">
+      {/* <section className="py-20 px-6 bg-[#050508]">
         <div className="max-w-5xl mx-auto">
           <motion.div {...fadeUp} className="text-center mb-4">
             <SectionLabel><Zap className="h-3 w-3" /> Activities</SectionLabel>
           </motion.div>
-          <SectionTitle>Training &amp; Activities</SectionTitle>
+          <SectionTitle>Training & Activities</SectionTitle>
           <motion.div
             {...fadeUp}
             className="grid md:grid-cols-3 gap-6"
@@ -343,7 +343,7 @@ const Aboutme = () => {
             </Card>
           </motion.div>
         </div>
-      </section>
+      </section> */}
 
       {/* ── Skills ── */}
       <section id="skills" className="py-20 px-6 bg-[#07070f]">
