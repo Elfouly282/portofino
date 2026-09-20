@@ -346,7 +346,7 @@ const Aboutme = () => {
       </section> */}
 
       {/* ── Skills ── */}
-      <section id="skills" className="py-20 px-6 bg-[#07070f]">
+      {/* <section id="skills" className="py-20 px-6 bg-[#07070f]">
         <div className="max-w-5xl mx-auto">
           <motion.div {...fadeUp} className="text-center mb-4">
             <SectionLabel>Tech Stack</SectionLabel>
@@ -380,7 +380,7 @@ const Aboutme = () => {
             ))}
           </motion.div>
         </div>
-      </section>
+      </section> */}
 
     </div>
   );
