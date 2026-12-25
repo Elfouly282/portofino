@@ -1,164 +1,174 @@
-/* eslint-disable no-unused-vars */
-import React from "react";
 import { motion } from "framer-motion";
-import { Typewriter } from "react-simple-typewriter";
-import { Download, ArrowRight, MapPin } from "lucide-react";
-import { FaGithub, FaNodeJs } from "react-icons/fa";
-import dartIcon from "/Images/dart-icon.svg";
-import flutterIcon from "/Images/flutter-icon.svg";
-const cv = "/CV/Abdelrahman%20Montaser%20Flutter%20CV.pdf";
-import myLogo from "/Images/elfouly-logo.svg";
+import { ArrowRight, Download, Layers, MapPin, Smartphone, Store, Users } from "lucide-react";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
+import photo from "/Images/ana.jpg";
 
-const techStack = [
-  { icon: dartIcon, label: "Dart" },
-  { icon: flutterIcon, label: "Flutter" },
-  { icon: <FaNodeJs className="w-5 h-5 text-green-500" />, label: "Node.js" },
+const cv = "/CV/Abdelrahman%20Montaser%20Flutter%20CV.pdf";
+
+const highlights = [
+  {
+    icon: Store,
+    title: "Store-ready apps",
+    text: "Published products on Google Play, App Store, and Huawei AppGallery.",
+  },
+  {
+    icon: Layers,
+    title: "Clean Architecture",
+    text: "Maintainable Flutter codebases with BLoC / Cubit and clear layers.",
+  },
+  {
+    icon: Smartphone,
+    title: "Product delivery",
+    text: "E-commerce, booking, and education apps built for real users.",
+  },
+  {
+    icon: Users,
+    title: "Team & mentoring",
+    text: "Worked with agencies and currently mentoring Flutter developers.",
+  },
 ];
 
-const Navbar = () => {
+const Hero = () => {
   return (
-    <section
-      id="home"
-      className="relative min-h-screen flex items-center bg-[#050508] overflow-hidden"
-    >
-      {/* Subtle grid background */}
-      <div className="absolute inset-0 bg-grid" />
+    <section id="home" className="relative scroll-mt-24 overflow-hidden bg-[#080b10] pt-28 pb-16 md:pt-32 md:pb-20">
+      <div className="pointer-events-none absolute -left-24 top-24 h-72 w-72 rounded-full bg-[#3ecfc0]/10 blur-3xl" />
+      <div className="pointer-events-none absolute -right-16 bottom-10 h-80 w-80 rounded-full bg-[#54c5f8]/10 blur-3xl" />
 
-      {/* Ambient glow blobs */}
-      <div className="absolute top-1/3 -left-32 w-[600px] h-[600px] bg-violet-700/8 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-1/4 -right-32 w-[500px] h-[500px] bg-cyan-500/8 rounded-full blur-3xl pointer-events-none" />
+      <div className="relative mx-auto max-w-6xl px-5 md:px-6">
+        <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
+          <div>
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#3ecfc0]/25 bg-[#3ecfc0]/10 px-3 py-1.5 text-xs font-semibold text-[#3ecfc0]"
+            >
+              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#3ecfc0]" />
+              Open to Flutter roles
+              <span className="text-white/20">·</span>
+              <MapPin size={12} />
+              Egypt
+            </motion.div>
 
-      <div className="relative max-w-7xl mx-auto px-6 pt-28 pb-20 flex flex-col md:flex-row items-center justify-between gap-16 w-full">
+            <motion.h1
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.05 }}
+              className="max-w-xl text-4xl font-extrabold leading-[1.08] tracking-tight text-white md:text-6xl"
+            >
+              Abdelrahman Montaser
+            </motion.h1>
 
-        {/* Left — text content */}
-        <div className="max-w-2xl space-y-7 text-center md:text-left">
+            <motion.p
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.1 }}
+              className="mt-3 text-lg font-semibold text-[#3ecfc0] md:text-xl"
+            >
+              Mid-Level Flutter Developer
+            </motion.p>
 
-          {/* <motion.span
-            className="inline-flex items-center gap-2 px-4 py-1.5 bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-semibold rounded-full uppercase tracking-widest"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-          >
-            <span className="w-1.5 h-1.5 bg-cyan-400 rounded-full animate-pulse" />
-            Available for work
-            <span className="text-gray-500">·</span>
-            <MapPin className="h-3 w-3" />
-            Egypt
-          </motion.span> */}
+            <motion.div
+              id="about"
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.14 }}
+              className="mt-6 scroll-mt-28"
+            >
+              <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[#3ecfc0]">About</p>
+              <p className="max-w-xl text-base leading-relaxed text-[#93a0ae] md:text-lg">
+                I am Abdelrahman Montaser, a Mid-Level Flutter Developer with 2+ years of experience
+                building production mobile applications for iOS, Android, and Huawei. I have contributed
+                to educational platforms, service apps, and e-commerce products, and I care about clean
+                code, stable releases, and a smooth user experience.
+              </p>
+            </motion.div>
 
-          <motion.h1
-            className="text-5xl md:text-7xl font-black text-white leading-[1.05] tracking-tight"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-          >
-            Abdelrahman
-            <br />
-            <span className="bg-gradient-to-r from-cyan-400 via-violet-400 to-purple-500 bg-clip-text text-transparent">
-              Montaser
-            </span>
-          </motion.h1>
-
-          <motion.div
-            className="text-xl md:text-2xl text-gray-400 font-medium min-h-[2rem]"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-          >
-            <Typewriter
-              words={[
-                "Flutter Developer",
-                "Mobile App Developer",
-                "Clean Code Advocate",
-              ]}
-              loop
-              cursor
-              cursorStyle="|"
-              typeSpeed={55}
-              deleteSpeed={80}
-              delaySpeed={2000}
-            />
-          </motion.div>
-
-          <motion.p
-            className="text-gray-500 text-base md:text-lg leading-relaxed max-w-lg"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-          >
-            2+ years building production-grade mobile apps.
-            Clean Architecture · BLoC / Cubit · Firebase · Supabase
-          </motion.p>
-
-          <motion.div
-            className="flex items-center gap-3 justify-center md:justify-start"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.35 }}
-          >
-            {techStack.map(({ icon, label }) => (
-              <div
-                key={label}
-                className="flex items-center gap-2 px-3 py-2 bg-white/[0.03] border border-white/[0.08] rounded-xl"
-              >
-                {typeof icon === 'string' ? (
-                  <img src={icon} alt={label} className="w-5 h-5" />
-                ) : (
-                  icon
-                )}
-                <span className="text-gray-400 text-sm font-medium">{label}</span>
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.18 }}
+              className="mt-8 flex flex-col gap-3"
+            >
+              <div className="flex flex-wrap gap-3">
+                <a
+                  href="#projects"
+                  className="inline-flex items-center gap-2 rounded-xl bg-[#3ecfc0] px-5 py-3 text-sm font-bold text-[#06221f] transition hover:bg-[#62ddd0]"
+                >
+                  View my projects
+                  <ArrowRight size={16} />
+                </a>
+                <a
+                  href="#contact"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:border-[#3ecfc0]/40"
+                >
+                  Send a message
+                </a>
+                <a
+                  href={cv}
+                  download
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-5 py-3 text-sm font-semibold text-[#d5dee8] transition hover:bg-white/5"
+                >
+                  <Download size={16} />
+                  Download CV
+                </a>
               </div>
-            ))}
-          </motion.div>
+              <div className="flex flex-wrap gap-3">
+                <a
+                  href="https://www.linkedin.com/in/abdelrahman-montaser-839600280"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-sm font-semibold text-[#d5dee8] transition hover:bg-white/5"
+                >
+                  <FaLinkedin />
+                  LinkedIn
+                </a>
+                <a
+                  href="https://github.com/Elfouly282"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-4 py-3 text-sm font-semibold text-[#d5dee8] transition hover:bg-white/5"
+                >
+                  <FaGithub />
+                  GitHub
+                </a>
+              </div>
+            </motion.div>
+          </div>
 
           <motion.div
-            className="flex flex-wrap gap-3 justify-center md:justify-start"
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.45 }}
+            transition={{ delay: 0.15, duration: 0.6 }}
+            className="mx-auto w-full max-w-sm"
           >
-            <a
-              href="#contact"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-cyan-500 to-violet-600 text-white font-semibold rounded-xl shadow-lg shadow-violet-500/20 hover:shadow-violet-500/40 hover:scale-105 transition-all duration-200 text-sm"
-            >
-              Contact Me
-              <ArrowRight className="h-4 w-4" />
-            </a>
-            <a
-              href="https://github.com/Elfouly282"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 bg-white/5 border border-white/10 text-gray-300 font-semibold rounded-xl hover:bg-white/10 hover:text-white hover:border-white/20 transition-all duration-200 text-sm"
-            >
-              <FaGithub className="h-4 w-4" />
-              GitHub
-            </a>
+            <div className="overflow-hidden rounded-[2rem] border border-white/10 bg-[#10151d] shadow-2xl shadow-black/30">
+              <img
+                src={photo}
+                alt="Abdelrahman Montaser"
+                className="block h-auto w-full object-contain"
+              />
+            </div>
           </motion.div>
         </div>
 
-        {/* Right — logo */}
-        <motion.div
-          className="relative flex-shrink-0 flex justify-center items-center"
-          initial={{ opacity: 0, scale: 0.9 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, delay: 0.3 }}
-        >
-          <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/20 via-violet-500/20 to-purple-500/20 rounded-full scale-[1.6] blur-3xl pointer-events-none" />
-          <motion.div
-            className="relative"
-            animate={{ y: [0, -14, 0] }}
-            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-          >
-            <img
-              src={myLogo}
-              alt="Abdelrahman Montaser Logo"
-              className="relative w-60 md:w-[320px] object-contain drop-shadow-2xl"
-            />
-          </motion.div>
-        </motion.div>
+        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {highlights.map((item, index) => (
+            <motion.div
+              key={item.title}
+              initial={{ opacity: 0, y: 18 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.22 + index * 0.05 }}
+              className="rounded-2xl border border-white/8 bg-[#10151d] p-5"
+            >
+              <item.icon className="mb-4 text-[#3ecfc0]" size={20} />
+              <h3 className="text-sm font-bold text-white">{item.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-[#93a0ae]">{item.text}</p>
+            </motion.div>
+          ))}
+        </div>
       </div>
     </section>
   );
 };
 
-export default Navbar;
+export default Hero;

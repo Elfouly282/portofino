@@ -1,42 +1,46 @@
 @import "tailwindcss";
-@import "flowbite/src/themes/default";
 
-@plugin "flowbite/plugin";
-@source "../node_modules/flowbite";
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-bg: #080b10;
+  --color-surface: #10151d;
+  --color-surface-2: #161c26;
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-accent: #3ecfc0;
+  --color-accent-2: #54c5f8;
+  --color-muted: #93a0ae;
+}
 
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  background-color: #050508;
-  color: #e2e8f0;
+  margin: 0;
+  overflow-x: hidden;
+  background-color: #080b10;
+  color: #e8eef5;
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
 }
 
-.bg-grid {
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
-  background-size: 64px 64px;
+::selection {
+  background: rgba(62, 207, 192, 0.28);
+  color: #fff;
 }
 
 ::-webkit-scrollbar {
-  width: 5px;
+  width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #050508;
+  background: #080b10;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2e1065;
-  border-radius: 4px;
+  background: #243140;
+  border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #5b21b6;
-}
-
-.rounded-full {
-  border-radius: 70px;
+  background: #3ecfc0;
 }
