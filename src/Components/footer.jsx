@@ -5,7 +5,7 @@ const Footer = () => {
     <footer className="border-t border-white/8 bg-[#080b10] px-5 py-8 md:px-6">
       <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 md:flex-row">
         <p className="text-sm text-[#93a0ae]">
-          © 2026 Abdelrahman Montaser · Flutter Developer
+          © 2026 Abdelrahman Montaser · Flutter & Node.js Developer
         </p>
         <div className="flex items-center gap-4">
           {[

@@ -19,7 +19,7 @@ const projects = [
     name: "KUBA Tours",
     tag: "Travel",
     description:
-      "Tourism and travel booking app — explore curated travel packages, book trips and hotel stays, and discover memorable tour experiences.",
+      "Tourism and travel booking platform built with Flutter and Node.js — explore packages, book trips and hotel stays, and discover tour experiences.",
     image: kubaTours,
     googlePlay: "https://play.google.com/store/apps/details?id=com.kuba.app",
     appStore: "https://apps.apple.com/us/app/kuba-tours/id6836252299",
@@ -72,7 +72,7 @@ const projects = [
     name: "Yala Match",
     tag: "Sports",
     description:
-      "Football field booking app with dashboards for players, field owners, and admins.",
+      "Football field booking platform with Flutter and Node.js, plus dashboards for players, field owners, and admins.",
     image: yalamatch,
     googlePlay: "https://play.google.com/store/apps/details?id=app.yalamatch",
     appStore: "https://apps.apple.com/eg/app/yalamatch/id6751447545",
@@ -155,11 +155,11 @@ const Projects = () => {
               transition={{ duration: 0.4, delay: index * 0.04 }}
               className="flex flex-col overflow-hidden rounded-2xl border border-white/8 bg-[#10151d]"
             >
-              <div className="relative h-52 overflow-hidden bg-[#0b1016]">
+              <div className="relative flex h-56 items-center justify-center overflow-hidden bg-[#0b1016] p-3">
                 <img
                   src={project.image}
                   alt={project.name}
-                  className="h-full w-full object-cover"
+                  className="max-h-full max-w-full object-contain"
                   loading="lazy"
                 />
                 <span className="absolute left-3 top-3 rounded-full border border-white/10 bg-black/50 px-2.5 py-1 text-[11px] font-semibold text-white backdrop-blur-sm">

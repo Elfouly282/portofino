@@ -1,31 +1,13 @@
-import { motion } from "framer-motion";
-import { ArrowRight, Download, Layers, MapPin, Smartphone, Store, Users } from "lucide-react";
+import { ArrowRight, Download, MapPin } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import photo from "/Images/ana.jpg";
 
-const cv = "/CV/Abdelrahman%20Montaser%20Flutter%20CV.pdf";
+const cv = "/CV/Abdelrahman%20Montaser%20CV.pdf";
 
-const highlights = [
-  {
-    icon: Store,
-    title: "Store-ready apps",
-    text: "Published products on Google Play, App Store, and Huawei AppGallery.",
-  },
-  {
-    icon: Layers,
-    title: "Clean Architecture",
-    text: "Maintainable Flutter codebases with BLoC / Cubit and clear layers.",
-  },
-  {
-    icon: Smartphone,
-    title: "Product delivery",
-    text: "E-commerce, booking, and education apps built for real users.",
-  },
-  {
-    icon: Users,
-    title: "Team & mentoring",
-    text: "Worked with agencies and currently mentoring Flutter developers.",
-  },
+const stats = [
+  { value: "2+", label: "Years experience" },
+  { value: "10+", label: "Published apps" },
+  { value: "3", label: "App stores" },
 ];
 
 const Hero = () => {
@@ -35,60 +17,46 @@ const Hero = () => {
       <div className="pointer-events-none absolute -right-16 bottom-10 h-80 w-80 rounded-full bg-[#54c5f8]/10 blur-3xl" />
 
       <div className="relative mx-auto max-w-6xl px-5 md:px-6">
-        <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_0.9fr]">
-          <div>
-            <motion.div
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#3ecfc0]/25 bg-[#3ecfc0]/10 px-3 py-1.5 text-xs font-semibold text-[#3ecfc0]"
-            >
-              <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#3ecfc0]" />
-              Open to Flutter roles
-              <span className="text-white/20">·</span>
-              <MapPin size={12} />
-              Egypt
-            </motion.div>
+        <div className="grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
+          <div className="order-1 mx-auto w-full max-w-[280px] sm:max-w-[320px] lg:order-2 lg:max-w-[360px]">
+            <div className="relative pb-4">
+              <div className="absolute -inset-5 rounded-[32px] bg-[#3ecfc0]/12 blur-2xl" />
+              <div className="relative overflow-hidden rounded-[28px] border border-[#3ecfc0]/30 bg-[#10151d] shadow-[0_24px_60px_rgba(0,0,0,0.45)]">
+                <img
+                  src={photo}
+                  alt="Abdelrahman Montaser, Flutter and Node.js Developer"
+                  className="block h-auto w-full object-contain"
+                />
+              </div>
+              <div className="absolute bottom-0 left-1/2 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full border border-[#3ecfc0]/30 bg-[#0c1218] px-3 py-1.5 text-xs font-semibold text-[#3ecfc0] shadow-lg">
+                <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#3ecfc0]" />
+                Open to Flutter & Node.js roles
+              </div>
+            </div>
+          </div>
 
-            <motion.h1
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.05 }}
-              className="max-w-xl text-4xl font-extrabold leading-[1.08] tracking-tight text-white md:text-6xl"
-            >
+          <div className="order-2 lg:order-1">
+            <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-semibold text-[#d5dee8]">
+              <MapPin size={12} className="text-[#3ecfc0]" />
+              Egypt · Open to remote
+            </div>
+
+            <h1 className="max-w-xl text-4xl font-extrabold leading-[1.08] tracking-tight text-white md:text-5xl lg:text-6xl">
               Abdelrahman Montaser
-            </motion.h1>
+            </h1>
 
-            <motion.p
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.1 }}
-              className="mt-3 text-lg font-semibold text-[#3ecfc0] md:text-xl"
-            >
-              Mid-Level Flutter Developer
-            </motion.p>
+            <p className="mt-3 text-lg font-semibold text-[#3ecfc0] md:text-xl">
+              Flutter Developer · Node.js Backend Developer
+            </p>
 
-            <motion.div
-              id="about"
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.14 }}
-              className="mt-6 scroll-mt-28"
-            >
-              <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[#3ecfc0]">About</p>
-              <p className="max-w-xl text-base leading-relaxed text-[#93a0ae] md:text-lg">
-                I am Abdelrahman Montaser, a Mid-Level Flutter Developer with 2+ years of experience
-                building production mobile applications for iOS, Android, and Huawei. I have contributed
-                to educational platforms, service apps, and e-commerce products, and I care about clean
-                code, stable releases, and a smooth user experience.
-              </p>
-            </motion.div>
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-[#93a0ae] md:text-lg">
+              I build production mobile apps for iOS, Android, and Huawei. With 2+ years of
+              experience across e-commerce, booking, and education products, I focus on clean
+              architecture, stable releases, and a polished user experience. I also build backend
+              services with Node.js, Express.js, MongoDB, and JWT authentication.
+            </p>
 
-            <motion.div
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.18 }}
-              className="mt-8 flex flex-col gap-3"
-            >
+            <div className="mt-8 flex flex-col gap-3">
               <div className="flex flex-wrap gap-3">
                 <a
                   href="#projects"
@@ -98,18 +66,18 @@ const Hero = () => {
                   <ArrowRight size={16} />
                 </a>
                 <a
-                  href="#contact"
-                  className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:border-[#3ecfc0]/40"
-                >
-                  Send a message
-                </a>
-                <a
                   href={cv}
-                  download
-                  className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-5 py-3 text-sm font-semibold text-[#d5dee8] transition hover:bg-white/5"
+                  download="Abdelrahman Montaser CV.pdf"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:border-[#3ecfc0]/40"
                 >
                   <Download size={16} />
                   Download CV
+                </a>
+                <a
+                  href="#contact"
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/10 px-5 py-3 text-sm font-semibold text-[#d5dee8] transition hover:bg-white/5"
+                >
+                  Contact me
                 </a>
               </div>
               <div className="flex flex-wrap gap-3">
@@ -132,38 +100,19 @@ const Hero = () => {
                   GitHub
                 </a>
               </div>
-            </motion.div>
-          </div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 24 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.15, duration: 0.6 }}
-            className="mx-auto w-full max-w-sm"
-          >
-            <div className="overflow-hidden rounded-[2rem] border border-white/10 bg-[#10151d] shadow-2xl shadow-black/30">
-              <img
-                src={photo}
-                alt="Abdelrahman Montaser"
-                className="block h-auto w-full object-contain"
-              />
             </div>
-          </motion.div>
+          </div>
         </div>
 
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {highlights.map((item, index) => (
-            <motion.div
-              key={item.title}
-              initial={{ opacity: 0, y: 18 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.22 + index * 0.05 }}
-              className="rounded-2xl border border-white/8 bg-[#10151d] p-5"
+        <div className="mt-14 grid gap-4 sm:grid-cols-3">
+          {stats.map((item) => (
+            <div
+              key={item.label}
+              className="rounded-2xl border border-white/8 bg-[#10151d] px-5 py-4"
             >
-              <item.icon className="mb-4 text-[#3ecfc0]" size={20} />
-              <h3 className="text-sm font-bold text-white">{item.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-[#93a0ae]">{item.text}</p>
-            </motion.div>
+              <p className="text-2xl font-extrabold text-white">{item.value}</p>
+              <p className="mt-1 text-sm text-[#93a0ae]">{item.label}</p>
+            </div>
           ))}
         </div>
       </div>

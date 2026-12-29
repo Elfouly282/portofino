@@ -43,9 +43,9 @@ const Contact = () => {
         className="mx-auto max-w-6xl px-5 md:px-6"
       >
         <p className="mb-3 text-xs font-bold uppercase tracking-[0.2em] text-[#3ecfc0]">Contact</p>
-        <h2 className="text-3xl font-extrabold text-white md:text-4xl">Let’s talk about a role or project</h2>
+        <h2 className="text-3xl font-extrabold text-white md:text-4xl">Let’s talk about a Flutter or Node.js role</h2>
         <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#93a0ae]">
-          Open to Flutter opportunities, freelance work, and product collaborations. I usually reply quickly.
+          Open to Flutter and Node.js opportunities, remote work, and product collaborations. I usually reply quickly.
         </p>
 
         <div className="mt-10 grid gap-6 lg:grid-cols-2">
